@@ -1,0 +1,10 @@
+**/node_modules/
+**/dist/
+**/.env
+**/*.log
+.DS_Store
+
+# Environment files and backups
+**/.env*
+!**/.env.example
+starlight-backend alias
